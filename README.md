@@ -19,12 +19,17 @@ Voraussetzung: Windows, PowerPoint, PowerShell.
 
 Einem Agenten genügt: „Baue mir eine Präsentation mit der Vorlage in diesem Ordner.“ Er liest zuerst [`CLAUDE.md`](CLAUDE.md) (bzw. [`AGENTS.md`](AGENTS.md)), fragt dann nach **Farben**, Schrift, Logo, Publikum und Notizen und baut erst danach. Der Standard ist Gelb auf Anthrazit, das ist aber nur ein Vorschlag.
 
+## Als Claude-Skill einbinden
+
+Im Repo liegt der Skill `praesentation` unter `.claude/skills/praesentation/`. Wer das Repo als Arbeitsordner öffnet, hat ihn sofort. Für alle Projekte den Ordner `praesentation` nach `%USERPROFILE%\.claude\skills\` kopieren. Danach genügt „Baue mir eine Präsentation“, der Agent liest `CLAUDE.md` und stellt die Fragen nach Farben, Schrift, Logo und Publikum.
+
 ## Inhalt
 
 | Pfad | Inhalt |
 |---|---|
 | `CLAUDE.md` | Anleitung und Regeln für Agenten (zuerst lesen) |
 | `AGENTS.md` | Kurzhinweis auf `CLAUDE.md` |
+| `.claude/skills/praesentation/` | Claude-Skill, der Anleitung und Fragen auslöst |
 | `baukasten.ps1` | Funktionen für Folientypen, Diagramme, Tabellen, Fußnoten |
 | `beispiel.ps1` | Jeder Folientyp einmal mit Platzhaltern |
 | `beispiele/` | Gebautes Beispiel und Folienbilder |
